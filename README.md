@@ -15,6 +15,23 @@ Duhok, Iraq
 
 ## Selected work
 
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/cloudyonthemic/keshi"><img src="https://raw.githubusercontent.com/cloudyonthemic/keshi/main/docs/images/dictate.png" alt="Keshi dictation interface" width="260"></a>
+      <br><strong>Keshi</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/cloudyonthemic/rasm"><img src="https://raw.githubusercontent.com/cloudyonthemic/rasm/main/docs/images/board.png" alt="Rasm whiteboard with sketches and notes" width="260"></a>
+      <br><strong>Rasm</strong>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/cloudyonthemic/vitrine"><img src="https://raw.githubusercontent.com/cloudyonthemic/vitrine/main/docs/images/editor.png" alt="Vitrine screen recording editor and timeline" width="260"></a>
+      <br><strong>Vitrine</strong>
+    </td>
+  </tr>
+</table>
+
 | Project | What I built | Stack |
 |---|---|---|
 | [Keshi](https://github.com/cloudyonthemic/keshi) | On-device macOS dictation with local text cleanup | macOS, Blood |
